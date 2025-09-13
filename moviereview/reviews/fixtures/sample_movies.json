@@ -1,0 +1,55 @@
+[
+    {
+      "model": "reviews.genre",
+      "pk": 1,
+      "fields": { "name": "Action" }
+    },
+    {
+      "model": "reviews.genre",
+      "pk": 2,
+      "fields": { "name": "Drama" }
+    },
+    {
+      "model": "reviews.movie",
+      "pk": 1,
+      "fields": {
+        "title": "Inception",
+        "actors": "Leonardo DiCaprio, Joseph Gordon-Levitt",
+        "genre": 1,
+        "release_date": "2010-07-16"
+      }
+    },
+    {
+      "model": "reviews.movie",
+      "pk": 2,
+      "fields": {
+        "title": "The Pursuit of Happyness",
+        "actors": "Will Smith, Jaden Smith",
+        "genre": 2,
+        "release_date": "2006-12-15"
+      }
+    },
+    {
+      "model": "reviews.review",
+      "pk": 1,
+      "fields": {
+        "movie": 1,
+        "reviewer": "Alice",
+        "rating": 5,
+        "comment": "Mind-blowing movie!",
+        "date": "2025-09-13T10:00:00Z"
+      }
+    },
+    {
+      "model": "reviews.review",
+      "pk": 2,
+      "fields": {
+        "movie": 2,
+        "reviewer": "Bob",
+        "rating": 4,
+        "comment": "Inspiring and emotional.",
+        "date": "2025-09-12T14:00:00Z"
+      }
+    }
+  ]
+  
